@@ -1,0 +1,3 @@
+#ifndef LCOLONQ_ROYALJELLY_H
+#define LCOLONQ_ROYALJELLY_H
+#endif

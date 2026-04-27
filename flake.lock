@@ -99,11 +99,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1766198852,
-        "narHash": "sha256-DZ0nqM4BwZwm0KzzJt74YVJmQYJDFR1gxuD+GIWDNQk=",
+        "lastModified": 1776209507,
+        "narHash": "sha256-PWtSumsuLypzhqawkGuIXh5LpD7/RtX5Lms5+Jy9RFU=",
         "owner": "lcolonq",
         "repo": "pit",
-        "rev": "e6329f2ce1df83fd729e79f7e92e55fe96a2e826",
+        "rev": "951871e363307203aee0752c9b51cf79f3fd887d",
         "type": "github"
       },
       "original": {
